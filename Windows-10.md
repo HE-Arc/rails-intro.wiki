@@ -3,7 +3,7 @@
 1. Installer [Postgres 9.6](https://www.postgresql.org/download/windows/)
 2. Facultativement [PostGIS 2.3](http://postgis.net/windows_downloads/) (géolocalisation)
 3. Installer [RailsInstaller (Win, Ruby 2.3+)](http://railsinstaller.org/en)
-4. Installer [Node.js 7.4](https://nodejs.org/en/)
+4. Installer [Node.js 7.5](https://nodejs.org/en/)
 4. Ajouter `C:\Program Files\PostgreSQL\9.6\bin` et `C:\Program Files\PostgreSQL\9.6\lib` dans `%PATH%`
 
 ### Créer la base de données
