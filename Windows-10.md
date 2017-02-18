@@ -16,6 +16,7 @@ postgres=# CREATE DATABASE hearc WITH ENCODING 'UTF8' OWNER hearc;
 CREATE DATABASE
 postgres=# GRANT ALL PRIVILEGES ON DATABASE hearc TO hearc;
 GRANT
+
 postgres=# \c hearc
 hearc=# DROP SCHEMA IF EXISTS public CASCADE;
 hearc=# CREATE SCHEMA hearc AUTHORIZATION hearc;
@@ -24,7 +25,8 @@ hearc=# CREATE SCHEMA production AUTHORIZATION hearc;
 CREATE SCHEMA
 hearc=# CREATE SCHEMA test AUTHORIZATION hearc;
 CREATE SCHEMA
-hearc=# -- POSTGIS
+
+hearc=# -- PostGIS (Facultatif)
 hearc=# CREATE EXTENSION IF NOT EXISTS postgis WITH SCHEMA hearc;
 CREATE EXTENSION
 hearc=# CREATE EXTENSION IF NOT EXISTS postgis WITH SCHEMA production;
